@@ -1,33 +1,36 @@
-# Hi, I'm Hiya Namdeo
 
-AI & full-stack developer intern based in Pune, India. I build RAG systems,
-React dashboards, and cloud data pipelines — and I ship them with tests.
+# Hi, I'm Hiya Namdeo 👋
 
-**Available immediately for a remote full-time paid internship.**
+**AI & Full-Stack Developer | Software Engineering Intern**
 
-- Currently: AI & Software Development Intern at Sports-N-AI (remote) — React admin
-  dashboards and REST API integration for schools, coaches, and athletes.
-- B.Tech, Electrical and Computer Engineering, MIT-WPU Pune (2023–2027).
+Final-year B.Tech Electrical and Computer Engineering student at MIT-WPU, Pune. I build AI-powered applications, full-stack platforms and cloud-based solutions with a focus on reliability and testing.
 
-## Featured work
+- 💻 AI & Software Development Intern at Sports-N-AI
+- 🎓 MIT-WPU, Pune (2023–2027)
+- 💼 Open to paid internships & entry-level software engineering roles
 
-- **[TraceIQ](https://github.com/hiyanamdeo175-oss/TraceIQ)** — RAG document Q&A
-  platform: upload PDFs, ask questions, get grounded answers with page-level
-  citations. Python, FastAPI, React, ChromaDB, MiniLM embeddings, local Qwen 2.5
-  via Ollama, with relevance checks and claim verification to control hallucination.
-- **[Exam Result Analytics System](https://github.com/hiyanamdeo175-oss/exam-result-analytics-system)**
-  — event-driven cloud pipeline on GCP (Flask, Cloud Functions, Firestore,
-  BigQuery), tested with 24 pytest cases and verified against pandas on 600 records.
-- **[EV SmartRoute](https://github.com/hiyanamdeo175-oss/ev-route-planner)** —
-  full-stack EV route planner with charging-station discovery and slot booking.
-  React + Flask, Google Maps API, deployed on Vercel and Render.
-  Live: https://ev-route-planner-three.vercel.app
+## 🛠️ Technical Skills
 
-## Tools I use daily
+- **Languages:** Python, Java, C++, JavaScript, TypeScript
+- **Development:** React, Node.js, Express, FastAPI, Flask
+- **AI/ML:** RAG, LLMs, Semantic Search, ChromaDB, Ollama
+- **Databases:** PostgreSQL, MySQL, MongoDB, Firestore
+- **Cloud & Tools:** GCP, Docker, Git, GitHub Actions, Pytest, Postman
 
-Python · React · TypeScript · Node.js/Express · FastAPI/Flask · REST APIs ·
-RAG & embeddings · GCP · Docker · SQL · Git
+## 🚀 Featured Projects
 
-## Find me
+| Project | Description |
+|---|---|
+| [TraceIQ](https://github.com/hiyanamdeo175-oss/TraceIQ) | AI-powered RAG platform with document Q&A, page-level citations and claim verification. |
+| [Exam Result Analytics](https://github.com/hiyanamdeo175-oss/exam-result-analytics-system) | Event-driven GCP data pipeline with 24 automated tests and validation across 600 records. |
+| [Encore](https://github.com/hiyanamdeo175-oss/encore-event-ticket-booking) | Full-stack event ticket booking platform with authentication and admin dashboard. |
+| [EV SmartRoute](https://github.com/hiyanamdeo175-oss/ev-route-planner) | EV route planning, charging-station discovery and slot booking platform. |
 
-- LinkedIn: https://www.linkedin.com/in/hiya-namdeo/
+## 📜 Certifications
+
+Google Cloud AI & ML · Infosys Springboard AI/ML · Flask Web Development · Data Visualization
+
+## 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hiya-namdeo/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hiyanamdeo175-oss)
